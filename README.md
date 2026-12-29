@@ -1,21 +1,35 @@
-﻿# By Sunny — Windows 10 and above
+﻿# Smooth for Windows 10 and 11
 
-Independent Windows x64 build downloads curated by Sunny. This is a distribution page for two separate upstream applications, not a fork that replaces their names or claims to be their official release.
+An independent Windows x64 build curated by Sunny, based on the Smooth project by Smooth contributors. This is not an official Smooth release. The app keeps its original project identity and GPL-3.0 license notice; this build adds Windows 10/11-specific naming and compatibility work.
 
 ## Downloads
 
-Open the Releases page and download the ZIP for the app you want. Keep all files in each ZIP together after extraction.
+Use the [latest release](https://github.com/mailsunny2007/by-sunny-windows-10-and-above/releases/latest):
 
-- **Smooth 0.6.0 — Windows 10 build** (`Smooth-Windows10-x64.zip`): includes the locally built Smooth app and required Microsoft runtime. Start with `Start Smooth.cmd`. This portable launcher has update checks disabled. Use `Start Smooth.cmd --try` to test without normal taskbar takeover.
-- **RustyFiles 1.3.5** (`RustyFiles-1.3.5-Windows-x64.zip`): locally compiled from the unmodified RustyFiles 1.3.5 source, with required companion files. Start with `Start RustyFiles.cmd`; Explorer replacement and experimental shell mode are not enabled.
+- **Smooth for Windows 10 and 11** — download `Smooth-for-Windows-10-and-11-x64.zip` and start with `Start Smooth.cmd`. It includes the needed Microsoft runtime. The portable launcher disables update checks initially; if enabled in Settings → About, this build checks this By Sunny repository, not the original Smooth repository.
+- **RustyFiles 1.3.5** — optional separate download, locally compiled from the unmodified upstream source. It does not enable Explorer replacement or experimental shell mode.
 
-Both bundles target Windows x64. Smooth normal mode can take over the taskbar; use `--try` first on another PC. RustyFiles supports Windows 10, though upstream notes it is less tested there. These are not installers.
+Both builds target Windows x64. Smooth normal mode can take over the taskbar; use `Start Smooth.cmd --try` to test without takeover. RustyFiles supports Windows 10, though upstream says it is less tested there. These are not installers.
 
-## Upstream credits and source
+## Feature previews
 
-These are independent builds, not official releases of either project. The applications retain their upstream product names and license notices.
+These are clean rendered previews from the build work, not screenshots of the live desktop. The About preview shows the new display name and disabled update-check setting.
 
-- Smooth is GPL-3.0. `Smooth-Windows10-source.zip` contains the corresponding modified source, Windows 10 patch, and build notes.
-- RustyFiles is MIT-licensed. `RustyFiles-1.3.5-source.zip` contains the unmodified 1.3.5 source snapshot and license.
+![About and version](screenshots/about.png)
 
-Release checksums are in `SHA256SUMS.txt`. Defender was enabled during local testing; the tested bundles had no detections.
+![Smooth bar](screenshots/bar-preview.png)
+
+![Start menu](screenshots/start-preview.png)
+
+![Quick settings](screenshots/quick-settings-preview.png)
+
+![Appearance and transparency](screenshots/appearance-preview.png)
+
+![App menu](screenshots/app-menu-preview.png)
+
+## Source and licenses
+
+- Smooth is GPL-3.0. The release includes the corresponding modified source archive, Windows 10 patch, and build notes. Product credits remain with Smooth contributors.
+- RustyFiles is MIT-licensed. The release includes the unmodified RustyFiles 1.3.5 source snapshot and license.
+
+SHA-256 checksums are attached to the release. Defender was enabled during local testing, and the tested bundles had no detections.
